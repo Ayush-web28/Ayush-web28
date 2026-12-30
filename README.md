@@ -46,8 +46,12 @@
 ### 📊 Stats — *Built, shipped, and shared*
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Ayush-web28&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8&icon_color=818cf8" alt="GitHub Stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ayush-web28&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8" alt="Top Languages" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Ayush-web28&theme=tokyonight" alt="Profile Details" />
+</div>
+
+<div align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Ayush-web28&theme=tokyonight" alt="GitHub Stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Ayush-web28&theme=tokyonight" alt="Repos per Language" />
 </div>
 
 <br />
@@ -60,18 +64,16 @@
 
 ### 🚀 Featured Projects
 
-<div align="center">
-  <a href="https://github.com/Ayush-web28/Dumb-And-Dumber">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Ayush-web28&repo=Dumb-And-Dumber&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8&icon_color=818cf8" alt="Dumb-And-Dumber" />
-  </a>
-</div>
+| Project | Links & Stats |
+| :--- | :--- |
+| **[Dumb-And-Dumber](https://github.com/Ayush-web28/Dumb-And-Dumber)** | ![Stars](https://img.shields.io/github/stars/Ayush-web28/Dumb-And-Dumber?style=flat-square&color=38bdf8) ![Language](https://img.shields.io/github/languages/top/Ayush-web28/Dumb-And-Dumber?style=flat-square&color=818cf8) ![Last Commit](https://img.shields.io/github/last-commit/Ayush-web28/Dumb-And-Dumber?style=flat-square&color=06b6d4) |
 
 ---
 
 ### 🏆 Highlights
 
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Ayush-web28&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6" alt="GitHub Trophies" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Ayush-web28&theme=tokyonight&utcOffset=5.5" alt="Productive Time" />
 </div>
 
 ---
@@ -87,7 +89,7 @@
 ### 📬 Contact
 
 <div align="center">
-  <a href="mailto:your-ayush.ct0406@gmail.com">
+  <a href="mailto:ayush.ct0406@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
   <a href="https://www.linkedin.com/in/ayush-trivedi-498859267/">
