@@ -1,7 +1,5 @@
 <!-- ==================== HEADER (Aurora Banner) ==================== -->
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:6366f1,100:06b6d4&height=200&section=header&text=AYUSH%20TRIVEDI&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Developer%20%E2%80%A2%20Builder%20%E2%80%A2%20Problem%20Solver&descAlignY=60&descSize=18&animation=fadeIn" width="100%" />
-</div>
+
 
 <!-- ==================== ASCII PORTRAIT / IDENTITY ==================== -->
 <div align="center">
