@@ -4,17 +4,11 @@
 <!-- ==================== ASCII PORTRAIT / IDENTITY ==================== -->
 <div align="center">
 
-```text
-   ╭───────────────────────────────────────────────────────────╮
-   │   ▄▀█ █▄█ █ █ █▀ █ █   ▀█▀ █▀█ █ █ █ █▀▀ █▀▄ █           │
-   │   █▀█  █  █▄█ ▄█ █▀█    █  █▀▄ █ ▀▄▀ ██▄ █▄▀ █           │
-   │                                                           │
-   │   > handle   : @Ayush-web28                               │
-   │   > focus    : Full-Stack Web & Interactive Experiences   │
-   │   > status   : Shipping code & learning every day         │
-   ╰───────────────────────────────────────────────────────────╯
-```
-
+<div align="center">
+  <a href="https://github.com/Ayush-web28">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&multiline=true&repeat=true&width=680&height=130&lines=AYUSH+TRIVEDI+%7C+%40Ayush-web28;%3E+focus+%3A+Full-Stack+Web+%26+Interactive+Experiences;%3E+status+%3A+Shipping+code+%26+learning+every+day" alt="Typing SVG" />
+  </a>
+</div>
   <p>
     <a href="https://github.com/Ayush-web28">
       <img src="https://komarev.com/ghpvc/?username=Ayush-web28&label=Profile%20Views&color=6366f1&style=for-the-badge" alt="Profile views" />
