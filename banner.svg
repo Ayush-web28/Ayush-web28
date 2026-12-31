@@ -1,0 +1,61 @@
+<svg viewBox="0 0 760 220" width="100%" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="aurora" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8">
+        <animate attributeName="stop-color" values="#38bdf8;#818cf8;#06b6d4;#38bdf8" dur="6s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="100%" stop-color="#818cf8">
+        <animate attributeName="stop-color" values="#818cf8;#06b6d4;#38bdf8;#818cf8" dur="6s" repeatCount="indefinite" />
+      </stop>
+    </linearGradient>
+
+    <style>
+      .bg { fill: #0d1117; }
+      .border { fill: none; stroke: url(#aurora); stroke-width: 2; }
+      .title { font: 700 32px 'Fira Code', 'Cascadia Code', Consolas, monospace; fill: url(#aurora); letter-spacing: 4px; }
+      .label { font: 600 15px 'Fira Code', Consolas, monospace; fill: #38bdf8; }
+      .text { font: 400 15px 'Fira Code', Consolas, monospace; fill: #e2e8f0; }
+      .cursor { fill: #38bdf8; animation: blink 1s step-end infinite; }
+
+      .line1 { opacity: 0; animation: fadeUp 0.6s ease forwards 0.2s; }
+      .line2 { opacity: 0; animation: fadeUp 0.6s ease forwards 0.8s; }
+      .line3 { opacity: 0; animation: fadeUp 0.6s ease forwards 1.4s; }
+      .line4 { opacity: 0; animation: fadeUp 0.6s ease forwards 2.0s; }
+
+      @keyframes fadeUp {
+        from { opacity: 0; transform: translateY(6px); }
+        to   { opacity: 1; transform: translateY(0); }
+      }
+      @keyframes blink {
+        0%, 100% { opacity: 1; }
+        50%      { opacity: 0; }
+      }
+    </style>
+  </defs>
+
+  <rect class="bg" x="2" y="2" width="756" height="216" rx="14" />
+  <rect class="border" x="2" y="2" width="756" height="216" rx="14" />
+
+  <!-- Title -->
+  <g class="line1">
+    <text class="title" x="40" y="64">AYUSH TRIVEDI</text>
+    <line x1="40" y1="80" x2="720" y2="80" stroke="#1e293b" stroke-width="1" />
+  </g>
+
+  <!-- Terminal Lines -->
+  <g class="line2">
+    <text class="label" x="40" y="115">&gt; handle  :</text>
+    <text class="text" x="155" y="115">@Ayush-web28</text>
+  </g>
+
+  <g class="line3">
+    <text class="label" x="40" y="145">&gt; focus   :</text>
+    <text class="text" x="155" y="145">Full-Stack Web &amp; Interactive Experiences</text>
+  </g>
+
+  <g class="line4">
+    <text class="label" x="40" y="175">&gt; status  :</text>
+    <text class="text" x="155" y="175">Shipping code &amp; learning every day</text>
+    <rect class="cursor" x="470" y="162" width="9" height="16" rx="1" />
+  </g>
+</svg>
