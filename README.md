@@ -5,9 +5,7 @@
 <div align="center">
 
 <div align="center">
-  <a href="https://github.com/Ayush-web28">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&multiline=true&repeat=true&width=680&height=130&lines=AYUSH+TRIVEDI+%7C+%40Ayush-web28;%3E+focus+%3A+Full-Stack+Web+%26+Interactive+Experiences;%3E+status+%3A+Shipping+code+%26+learning+every+day" alt="Typing SVG" />
-  </a>
+  <img src="./banner.svg" alt="Ayush Trivedi" width="100%" />
 </div>
   <p>
     <a href="https://github.com/Ayush-web28">
