@@ -5,7 +5,9 @@
 <div align="center">
 
 <div align="center">
+  <div align="center">
   <img src="./banner.svg" alt="Ayush Trivedi" width="100%" />
+   </div> 
 </div>
   <p>
     <a href="https://github.com/Ayush-web28">
